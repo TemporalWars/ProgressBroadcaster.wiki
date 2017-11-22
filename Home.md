@@ -1,6 +1,7 @@
 <div class="wikidoc">
 <h3>Progress Broadcasting Library and Animated Progress-Bar Control</h3>
-[http://temporalwars.com/CodeHelpers/ProgressBroadcaster](http://temporalwars.com/CodeHelpers/ProgressBroadcaster)
+
+<a href="http://temporalwars.com/CodeHelpers/ProgressBroadcaster" >http://temporalwars.com/CodeHelpers/ProgressBroadcaster</a>
 
 To communicate progress-iteration simply and quickly using a two-part component design.
 
