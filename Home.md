@@ -1,4 +1,5 @@
-**Progress Broadcasting Library and Animated Progress-Bar Control**
+<div class="wikidoc">
+<h3>Progress Broadcasting Library and Animated Progress-Bar Control</h3>
 [http://temporalwars.com/CodeHelpers/ProgressBroadcaster](http://temporalwars.com/CodeHelpers/ProgressBroadcaster)
 
 To communicate progress-iteration simply and quickly using a two-part component design.
@@ -9,7 +10,7 @@ The second component will be a WPF user-control assembly.  This WPF user-control
 
 The two components are then connected to allow progress information to flow from the +progress-broadcaster+ directly to the WPF progress-bar user-control.
 
-![](Home_ProgressBroadcastingComponentsDiagramPic2_887x512.png)
+<img src="https://github.com/TemporalWars/ProgressBroadcaster/blob/master/Home_ProgressBroadcastingComponentsDiagramPic2_887x512.png" >
 
 Within the WPF user-control, a progress-animation algorithm is included.  The progress-animation algorithm uses an averaging timer to track the rate of updates sent from the broadcasting component.  This information is used to update the progress-bar's animation over time, which is reflected in the rate of movement for the progress-bar's animation.
 
@@ -17,6 +18,7 @@ For my first check-in, only the broadcasting component assembly code is availabl
 
 Ben Scharbach
  
+</div><div class="ClearBoth"></div>
 
 
 
