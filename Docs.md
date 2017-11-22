@@ -4,7 +4,7 @@
 
 <a href="https://github.com/TemporalWars/ProgressBroadcaster/wiki/How-To-Setup-the-Progress-Receiver-WPF-user-control">How-To Setup the Progress-Receiver WPF user-control?</a><br>
 
-<a href="/wikipage?title=How-To%20Setup%20the%20Progress-Broadcaster%20Component%3f&referringTitle=Documentation">How-To Setup the Progress-Broadcaster Component?</a><br>
+<a href="https://github.com/TemporalWars/ProgressBroadcaster/wiki/How-To-Setup-the-Progress-Broadcaster-Component">How-To Setup the Progress-Broadcaster Component?</a><br>
 <br>
 
 <img src="https://github.com/TemporalWars/ProgressBroadcaster/blob/master/Home_ProgressBroadcastingComponentsDiagramPic2_887x512.png" >
