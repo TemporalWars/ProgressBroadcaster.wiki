@@ -1,7 +1,9 @@
 <div class="wikidoc">
 <p>To use the <strong>Progress-Broadcaster</strong> components, simply follow the instructions below;<br>
 <br>
-<a href="/wikipage?title=How-To%20Setup%20the%20Progress-Receiver%20WPF%20user-control%3f&referringTitle=Documentation">How-To Setup the Progress-Receiver WPF user-control?</a><br>
+
+<a href="https://github.com/TemporalWars/ProgressBroadcaster/wiki/How-To-Setup-the-Progress-Receiver-WPF-user-control">How-To Setup the Progress-Receiver WPF user-control?</a><br>
+
 <a href="/wikipage?title=How-To%20Setup%20the%20Progress-Broadcaster%20Component%3f&referringTitle=Documentation">How-To Setup the Progress-Broadcaster Component?</a><br>
 <br>
 
