@@ -1,14 +1,11 @@
 <div class="wikidoc">
-To use the **Progress-Broadcaster** components, simply follow the instructions below;
-
-
-
-[How-To Setup the Progress-Receiver WPF user-control?](How-To-Setup-the-Progress-Receiver-WPF-user-control_)
+<p>To use the <strong>Progress-Broadcaster</strong> components, simply follow the instructions below;<br>
 <br>
-[How-To Setup the Progress-Broadcaster Component?](-How-To-Setup-the-Progress-Broadcaster-Component_)
-
-![](Documentation_ProgressBroadcastingComponentsDiagramPic2_887x512.png)
-
-Thanks,
-Ben Scharbach
+<a href="/wikipage?title=How-To%20Setup%20the%20Progress-Receiver%20WPF%20user-control%3f&referringTitle=Documentation">How-To Setup the Progress-Receiver WPF user-control?</a><br>
+<a href="/wikipage?title=How-To%20Setup%20the%20Progress-Broadcaster%20Component%3f&referringTitle=Documentation">How-To Setup the Progress-Broadcaster Component?</a><br>
+<br>
+<img title="ProgressBroadcastingComponentsDiagramPic2_887x512.png" src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=progressbroadcasting&DownloadId=1646387" alt="ProgressBroadcastingComponentsDiagramPic2_887x512.png"><br>
+<br>
+Thanks,<br>
+Ben Scharbach</p>
 </div><div class="ClearBoth"></div>
